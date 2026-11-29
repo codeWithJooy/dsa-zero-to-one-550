@@ -3,7 +3,7 @@ Q001. Classify a Number
 - Difficulty: Beginner
 - Prerequisites: Variables, input/output, comparisons
 - Expected solving time: 5–10 min
-Problem statement
+-Problem statement
 Given an integer N, print Positive if N > 0, Negative if N < 0, otherwise Zero.
 Examples
 10 → Positive; -5 → Negative; 0 → Zero
