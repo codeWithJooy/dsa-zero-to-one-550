@@ -3,7 +3,7 @@
 ### Learn to Think. Learn to Solve. Learn to Optimize. Learn to Generalize.
 
 <p align="center">
-  <img src="assets/dsa-zero-to-one-550-banner.png" alt="DSA Zero to One 550 Banner" width="100%">
+  <img src="assets/dsa-zero-to-one-550-banner.jpg" alt="DSA Zero to One 550 Banner" width="100%">
 </p>
 
 <p align="center">
